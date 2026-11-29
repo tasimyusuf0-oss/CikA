@@ -7,7 +7,7 @@ E-Surat dan arsip digital UPTD SPF SD Inpres Bira 1.
 | Berkas | Fungsi |
 |---|---|
 | `index.html` | Aplikasi (halaman utama GitHub Pages) |
-| `manifest.webmanifest`, `icon-192.png`, `icon-512.png` | Agar bisa dipasang di layar utama HP |
+| `manifest.webmanifest`, `icon-*.png` (termasuk versi maskable) | Agar bisa dipasang di layar utama HP |
 | `.nojekyll` | Mematikan pemrosesan Jekyll |
 | `backend/Code.gs` | Backend Apps Script (tempel ke proyek Apps Script, bukan ke GitHub Pages) |
 
